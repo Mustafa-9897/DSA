@@ -18,7 +18,9 @@ public:
             int row=it.second.first;
             int col=it.second.second;
 
+            if(val>dist[row][col]) continue;
             if(row==n-1 && col==m-1) return val;
+
             int wt= (row+col)%2==0 ? 1 : 2;
 
             for(int i=0;i<4;i++){
