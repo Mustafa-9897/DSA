@@ -1,15 +1,11 @@
 class Cashier {
 public:
-    //vector<int>nums,price;
     unordered_map<int,int>mpp;
     int customernum=0;
     int disc;
     int nth;
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
-        mpp.clear();
         for(int i=0;i<products.size();i++){
-            // nums[i]=products[i];
-            // price[i]=prices[i];
             mpp[products[i]]=prices[i];
         }
         disc=discount;
