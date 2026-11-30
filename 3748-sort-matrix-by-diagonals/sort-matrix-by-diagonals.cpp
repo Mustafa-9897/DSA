@@ -19,7 +19,7 @@ public:
         unordered_map<int,int>idx;
         for(int i=0;i<n;i++){
             for(int j=0;j<n;j++){
-                grid[i][j]=mpp[i-j][idx[i-j]];
+                grid[i][j]=mpp[i-j][idx[i-j]]; // intially jab idx map me i-j vali koi key,el pair nahi hai to it contains 0 , then you do idx[i-j]++ so it inserts i-j,1 then keeps increasing it
                 idx[i-j]++;
             }
         }
