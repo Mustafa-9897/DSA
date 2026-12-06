@@ -20,9 +20,11 @@ public:
             extra -= give_children_extra;
             cnt1 -= give_children_extra;
 
+            // after giving extra to adults also , then we are not doing extra -= , becuase after giving adults extra also there will be no either extar or (cnt1 and cnt2)
             int give_adults_extra=min(extra,cnt2);
             cnt2 -= give_adults_extra;
 
+            // agar t=0 pe cnt1=0 ho gaya to time += 5 karne ki koi zaroorat nahi hai , just return time=0
             if(cnt1>0) time += 5;
         }
         return time;
