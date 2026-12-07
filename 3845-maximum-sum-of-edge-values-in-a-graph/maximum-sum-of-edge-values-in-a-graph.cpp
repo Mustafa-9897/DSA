@@ -5,7 +5,7 @@ public:
 
         // means a cycle
         if(edges.size()==n){
-            return sum-(2*n-3);
+            return sum-(2*n-1)+2;
         }
 
         // no cycle, just a simple path
