@@ -13,12 +13,12 @@ public:
             i++;
             int num=0;
             while(i<n && s[i]!=' '){
-                num=num*10+(s[i]-'0');
+                num=num*10+(s[i]-'0'); // when you want convert the chars from '0' to '9' into integers , you will do s[i]-'0' and not s[i]-'a'
                 i++;
             }
             
             for(int j=0;j<temp.size();j++){
-                ans += (temp[j]-'a'-num%26+26)%26 + 'a';
+                ans += ((temp[j]-'a') - (num%26) + 26) % 26 + 'a'; // do num%26 because num can be greter than 26 , and + 26 to make positive if in case after subtracting from temp[j]-'a' it comes as negative.
             }
             ans += ' ';
             i++;
