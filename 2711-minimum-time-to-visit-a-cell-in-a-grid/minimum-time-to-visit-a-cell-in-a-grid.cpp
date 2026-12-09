@@ -31,6 +31,7 @@ public:
                 int nc=col+c[i];
                 if(nr>=0 && nr<n && nc>=0 && nc<m && !vis[nr][nc]){
                     int newtime=time+1;
+                    // you have to pass your time by traversing back and forth till you attain the time when you van visit the next node(you can traverse back and forth to an already visited cell )
                     if(newtime<grid[nr][nc]){
                         int diff=grid[nr][nc]-newtime;
                         if(diff%2==0){
