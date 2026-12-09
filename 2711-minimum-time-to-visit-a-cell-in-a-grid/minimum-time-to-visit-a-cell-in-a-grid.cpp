@@ -34,9 +34,11 @@ public:
                     // you have to pass your time by traversing back and forth till you attain the time when you van visit the next node(you can traverse back and forth to an already visited cell )
                     if(newtime<grid[nr][nc]){
                         int diff=grid[nr][nc]-newtime;
+                        // 3 5 10 (6,7,8,9) at t=9 you will reach node 5 now go to node 10 since till you reach node an extra second will get consumed so you will reach at node 10 at t=10 whill is allowed , therefore (t=node)
                         if(diff%2==0){
                             newtime=grid[nr][nc];
                         }
+                        // eg. 3 4 10 , go from node 4 to node 3 (5,6,7,8,9,10) at t=10 you will reach node 4 again now you can go to node 10 , since to go there it takes an extra second so t=11(10+1).
                         else newtime=grid[nr][nc]+1;
                     }
                     pq.push({newtime,{nr,nc}});
