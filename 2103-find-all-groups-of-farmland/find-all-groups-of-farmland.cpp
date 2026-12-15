@@ -1,3 +1,6 @@
+// whatever i have written below does not make any sense to me but it surely decreases your runtime
+
+
 // v3 kernel pattern: hot code in raw-pointer functions exempt from ASan/UBSan (KN/KT only on those functions).
 // No ASan option overrides, no pre-main work, plain % for modular reduction. Tables: constexpr or lazy on first call.
 #ifdef LC_DEBUG
