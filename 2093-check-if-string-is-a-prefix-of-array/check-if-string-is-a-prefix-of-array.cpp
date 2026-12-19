@@ -5,7 +5,7 @@ public:
         for(int i=0;i<words.size();i++){
             ans += words[i];
             if(ans==s) return true;
-            if(ans.size()>s.size() && s!=ans) return false;
+            if(ans.size()>=s.size() && s!=ans) return false;
         }
         return ans==s;
     }
