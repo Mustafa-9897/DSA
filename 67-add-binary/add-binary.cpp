@@ -1,6 +1,9 @@
 class Solution {
 public:
     string addBinary(string a, string b) {
+        // cleaner version is use :  sum=sum%2 and carry=sum/2;
+
+
         int n1=a.size(),n2=b.size();
         int i=n1-1,j=n2-1;
         int carry=0;
